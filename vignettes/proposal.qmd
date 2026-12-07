@@ -10,7 +10,9 @@ bibliography: refs.bib
 
 ## Research Question:
 
-Among those outbreaks where drinking water was responsible, how is water type related to the presence of >= 1 death stemming from the outbreak, adjusting for etiology and illnesses.
+The following paper was chosen as a motivating bibliographic reference: [@Kunz2024]
+
+For the time period of 2015 - 2020, waterborne disease outbreak data were collected via the National Outbreak Reporting System (NORS) to the CDC that showed that 4% of drinking water-associated illness cases resulted in deaths (with 88 deaths total), with the bacterium Legionella largely responsible [@Kunz2024]. Given that a thorough understanding of the factors that contribute to this lethality can drive effective outbreak response programs and public health guidance, I formulated the following research question: within the available CDC waterborne data set, among those outbreaks where drinking water was responsible, how is water type related to the presence of >= 1 death stemming from the outbreak, adjusting for etiology and illnesses?
 
 ## Unit of Analysis and Population
 
@@ -28,13 +30,11 @@ The outcome variable in this analysis will be coded into a binary (dichotomous) 
 
 The potential confounders I choose to assess for this analysis include etiology and illnesses. Regarding etiology, I choose this as different pathogens vary in their lethality, and this etiology may also be assocatied with the particular water type. It will be coded a nominal categorical variables. Regarding illnesses, this serves as a proxy covariate representing the spread (person-count wise) of the outbreak, which influences the presence of >=1 deaths of the outbreak, and may be assocaited with water type.
 
-The following paper was chosen as a motivating bibliographic reference: [@Kunz2024]
-
 # Analysis 2:
 
 ## Research Question:
 
-Has the age-adjusted firearm mortality rate changed differently, from 2005 to 2024, across different US census regions? Put another way, is census region an effect modifier in the relationship between time and age-adjusted fire arm mortality rate. 
+Using the CDC WONDER (Wide-ranging Online Data for Epidemiologic Research) database, data were retrieved and analyzed that showed that while national age-adjusted firearm mortality rates remained fairly constant from 1999 up until 2014 (when they began to increase), the timing of this shift varied across states, with several subgroups and states showing increases before 2014 [@Bailey2019]. This geography-based heterogeneity in trends motivates the following research question of mine: has the age-adjusted firearm mortality rate changed differently, from 2005 to 2024, across different US census regions? Put another way, is census region an effect modifier in the relationship between time and age-adjusted firearm mortality rate?
 
 ## Unit of Analysis and Population
 
@@ -51,7 +51,4 @@ The outcome variable here is a continuous variable that represents the age-adjus
 ## Confounder(s)
 
 Due to how few variables are included in this CDC dataset, I am not considering potential confounder covariates in this analysis.
-
-The following paper was chosen as a motivating bibliographic reference: [@Bailey2019]
-
 
