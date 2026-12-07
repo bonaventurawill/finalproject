@@ -45,6 +45,9 @@ covariate representing the spread (person-count wise) of the outbreak,
 which influences the presence of \>=1 deaths of the outbreak, and may be
 assocaited with water type.
 
+The following paper was chosen as a motivating bibliographic reference:
+([Kunz et al. 2024](#ref-Kunz2024))
+
 ## Analysis 2:
 
 ### Research Question:
@@ -79,3 +82,17 @@ age-adjusted firearm mortality rate (per 100,000 people).
 
 Due to how few variables are included in this CDC dataset, I am not
 considering potential confounder covariates in this analysis.
+
+The following paper was chosen as a motivating bibliographic reference:
+([Bailey et al. 2019](#ref-Bailey2019))
+
+Bailey, Hannah M., Yi Zuo, Feng Li, et al. 2019. “Changes in Patterns of
+Mortality Rates and Years of Life Lost Due to Firearms in the United
+States, 1999 to 2016: A Joinpoint Analysis.” *PloS One* (United States)
+14 (11): e0225223. <https://doi.org/10.1371/journal.pone.0225223>.
+
+Kunz, Jasen M., Hannah Lawinger, Shanna Miko, et al. 2024. “Surveillance
+of Waterborne Disease Outbreaks Associated with Drinking Water - United
+States, 2015-2020.” *Morbidity and Mortality Weekly Report. Surveillance
+Summaries (Washington, D.C. : 2002)* (United States) 73 (1): 1–23.
+<https://doi.org/10.15585/mmwr.ss7301a1>.

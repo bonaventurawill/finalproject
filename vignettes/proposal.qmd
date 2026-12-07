@@ -2,7 +2,7 @@
 title: "BST260 Final Project Proposal"
 subtitle: "To BST260 Teaching Team, Fall 2026"
 author: "William Bonaventura"
-date: 2026-18-09
+date: 2026-09-18
 bibliography: refs.bib
 ---
 
@@ -28,6 +28,7 @@ The outcome variable in this analysis will be coded into a binary (dichotomous) 
 
 The potential confounders I choose to assess for this analysis include etiology and illnesses. Regarding etiology, I choose this as different pathogens vary in their lethality, and this etiology may also be assocatied with the particular water type. It will be coded a nominal categorical variables. Regarding illnesses, this serves as a proxy covariate representing the spread (person-count wise) of the outbreak, which influences the presence of >=1 deaths of the outbreak, and may be assocaited with water type.
 
+The following paper was chosen as a motivating bibliographic reference: [@Kunz2024]
 
 # Analysis 2:
 
@@ -51,6 +52,6 @@ The outcome variable here is a continuous variable that represents the age-adjus
 
 Due to how few variables are included in this CDC dataset, I am not considering potential confounder covariates in this analysis.
 
-
+The following paper was chosen as a motivating bibliographic reference: [@Bailey2019]
 
 
