@@ -31,7 +31,7 @@ excluded.
 
 The outcome variable in this analysis will be coded into a binary
 (dichotomous) outcome variable representing whether or not \>= 1 death
-occured from this outbreak. Therefore, it is dichotomous categorical,
+occurred from this outbreak. Therefore, it is dichotomous categorical,
 and will be assessed via a logistic regression model.
 
 ### Confounder(s)
@@ -67,13 +67,13 @@ Our main effect exposure variable will be continuous year, and will ran
 from 2005 to 2024. I will code it as a numeric, continuous variable. Our
 other covariate, for which we are assessing as a potential effect
 modifier, will be a new variable (that I will defined and code) called
-region. This will be coded at a (nominal) categorical variable, and will
+region. This will be coded as a (nominal) categorical variable, and will
 have several categories.
 
 ### Outcome Variable
 
 The outcome variable here is a continuous variable that represents the
-age-adjusted firearm mortality rate (per 100,000 people)
+age-adjusted firearm mortality rate (per 100,000 people).
 
 ### Confounder(s)
 

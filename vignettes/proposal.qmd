@@ -3,6 +3,7 @@ title: "BST260 Final Project Proposal"
 subtitle: "To BST260 Teaching Team, Fall 2026"
 author: "William Bonaventura"
 date: 2026-18-09
+bibliography: refs.bib
 ---
 
 # Analysis 1:
@@ -21,7 +22,7 @@ The exposure variable(s) in this analysis include our main effect 'water type', 
 
 ## Outcome Variable
 
-The outcome variable in this analysis will be coded into a binary (dichotomous) outcome variable representing whether or not \>= 1 death occured from this outbreak. Therefore, it is dichotomous categorical, and will be assessed via a logistic regression model.
+The outcome variable in this analysis will be coded into a binary (dichotomous) outcome variable representing whether or not \>= 1 death occurred from this outbreak. Therefore, it is dichotomous categorical, and will be assessed via a logistic regression model.
 
 ## Confounder(s)
 
@@ -40,11 +41,11 @@ The unit of analysis here is the specific firearm mortality information for a pa
 
 ## Exposure Variable(s)
 
-Our main effect exposure variable will be continuous year, and will ran from 2005 to 2024. I will code it as a numeric, continuous variable. Our other covariate, for which we are assessing as a potential effect modifier, will be a new variable (that I will defined and code) called region. This will be coded at a (nominal) categorical variable, and will have several categories. 
+Our main effect exposure variable will be continuous year, and will ran from 2005 to 2024. I will code it as a numeric, continuous variable. Our other covariate, for which we are assessing as a potential effect modifier, will be a new variable (that I will defined and code) called region. This will be coded as a (nominal) categorical variable, and will have several categories. 
 
 ## Outcome Variable
 
-The outcome variable here is a continuous variable that represents the age-adjusted firearm mortality rate (per 100,000 people) 
+The outcome variable here is a continuous variable that represents the age-adjusted firearm mortality rate (per 100,000 people). 
 
 ## Confounder(s)
 

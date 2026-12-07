@@ -29,3 +29,12 @@ unique(waterbourne_df_subset$illnesses)
 # https://www.cdc.gov/nchs/state-stats/deaths/firearms.html
 data(cdcfiremort, package = "finalproject")
 
+# code for generating the combined .bib file, to be referenced from within the .qmd proposal file
+rbibutils::bibConvert("pmc_11892353.nbib", "kunz.bib",
+                      informat = "nbib", outformat = "bibtex")
+
+rbibutils::bibConvert("pmc_6874349.nbib", "bailey.bib",
+                      informat = "nbib", outformat = "bibtex")
+
+# combine into one refs.bib
+writeLines(c(readLines("kunz.bib"), "", readLines("bailey.bib")), "refs.bib")
