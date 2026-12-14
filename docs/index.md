@@ -13,4 +13,14 @@ mortality rate changed in a different manner, during the time period of
 2005 to 2024, across different US census regions? Through the use of
 several R data manipulation and regression pacakges, conclusions for
 these questions, according to the available data provided, were made,
-and are included on this final project webpage. Thank you!
+and are included on this final project webpage.
+
+Please refer to the two papers below for further context and background
+regarding these two analyses.
+
+Analysis \#1: (<https://www.cdc.gov/mmwr/volumes/73/ss/ss7301a1.htm>)
+
+Analysis \#2:
+(<https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0225223>)
+
+Thank you!
