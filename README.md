@@ -1,14 +1,13 @@
-# finalproject
+# BST260 Final Project for William Bonaventura
 
-Final Project Page for William Bonaventura
+This final project applies a few of the EDA and regression methods we have learned throughout BST260
+to two publicly available data sets from the CDC. In the first analysis, the topic of waterborne 
+outbreak factors was explored, and the following question was posed: among outbreaks where drinking
+water was responsible, what is the relationship between water and the presence of >= 1 death stemming 
+from the outbreak, after adjusting for variables including etiology and illnesses? In the second analysis, 
+the focus shifted towards firearm related mortality rates, and the following questions was asked: has the 
+age-adjusted firearm mortality rate changed in a different manner, during the time period of 2005 to 2024, 
+across different US census regions? Through the use of several R data manipulation and regression pacakges, 
+conclusions for these questions, according to the available data provided, were made, and are included on 
+this final project webpage. Thank you!
 
-Instructions and template for projects for 2026 HSPH BST260
-
-Your project will be a working GitHub pages site that presents your interpretation
-of features of public health datasets.
-
-Please see [instructions](https://vjcitn.github.io/bst260project-template/articles/instructions.html) to set up the infrastructure for your project and to learn about available datasets
-
-Please see [project suggestion text](https://vjcitn.github.io/bst260project-template/articles/stubs.html) for
-some suggestions of how you might proceed with project work on selected datasets.  More content will be
-added to this page in the near future.
