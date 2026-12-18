@@ -1,0 +1,52 @@
+---
+title: "Vignette 2"
+subtitle: "To BST260 Teaching Team, Fall 2026"
+author: "William Bonaventura"
+date: 2026-12-18
+---
+
+# Vignette 2 Topic
+
+## Overview and Research Question: 
+
+
+
+## Code and data setup 
+
+```{r}
+
+
+```
+
+## Exploratory Data Analysis and Descriptive Statistics
+
+```{r}
+
+```
+
+...
+
+```{r}
+
+```
+
+...
+
+## Statistical Analysis (Regression)
+
+```{r}
+
+
+```
+
+...
+
+## Discussion and Interpretations
+
+...
+
+## Limitations and Future Exploration Suggestions
+
+...
+
+
