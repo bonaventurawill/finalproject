@@ -24,3 +24,20 @@ Analysis \#2:
 (<https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0225223>)
 
 Thank you!
+
+## Featured Graphics
+
+### [Analysis \#1: Waterborne Illness Outbreaks](https://github.com/vjcitn/bst260project-template/articles/vignette_1.md)
+
+![Proportion of waterborne illness outbreaks with \>= 1 death by water
+type](reference/figures/vignette1_water_type.png)
+
+Proportion of waterborne illness outbreaks with \>= 1 death by water
+type
+
+### [Analysis \#2: Age-Adjusted Firearm Mortality](https://github.com/vjcitn/bst260project-template/articles/vignette_2.md)
+
+![Age-adjusted firearm mortality rate over time, by US Census
+region](reference/figures/vignette2_region_trends.png)
+
+Age-adjusted firearm mortality rate over time, by US Census region

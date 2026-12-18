@@ -19,3 +19,10 @@ Analysis #2: (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.
 
 Thank you!
 
+## Featured Graphics
+
+### [Analysis #1: Waterborne Illness Outbreaks](articles/vignette_1.html)
+![Proportion of waterborne illness outbreaks with >= 1 death by water type](man/figures/vignette1_water_type.png)
+
+### [Analysis #2: Age-Adjusted Firearm Mortality](articles/vignette_2.html)
+![Age-adjusted firearm mortality rate over time, by US Census region](man/figures/vignette2_region_trends.png)
