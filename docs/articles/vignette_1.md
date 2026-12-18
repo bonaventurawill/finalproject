@@ -1,4 +1,4 @@
-# Vignette 1
+# Vignette 1 - Waterborne Illness Outbreaks
 
 ## Water-borne Illness Outbreak Lethality and Water Type
 
@@ -6,15 +6,16 @@
 
 Motivated by CDC NORS surveillance findings that showed that 4% of
 drinking water–associated illness cases resulted in at least one death
-(with Legionella largely responsible) \[@Kunz2024\], I formulated the
-following research question to explore the relationship between water
-type and outbreak lethality: is water type associated with the presence
-of \>= 1 deaths stemming from the outbreak, after adjusting for etiology
-and illnesses as potential confounders. In order to investigate this
-relationship (at least according to the data available), I chose to
-perform a logistic regression analysis, with \>= 1 deaths as the binary
-outcome and water type as a categorical predictor. Coefficient estimates
-resulting from the fitted model were interpreted accordingly.
+(with Legionella largely responsible) ([Kunz et al.
+2024](#ref-Kunz2024)), I formulated the following research question to
+explore the relationship between water type and outbreak lethality: is
+water type associated with the presence of \>= 1 deaths stemming from
+the outbreak, after adjusting for etiology and illnesses as potential
+confounders? In order to investigate this relationship (at least
+according to the data available), I chose to perform a logistic
+regression analysis, with \>= 1 deaths as the binary outcome and water
+type as a categorical predictor. Coefficient estimates resulting from
+the fitted model were interpreted accordingly.
 
 ### Code and data setup
 
@@ -77,12 +78,12 @@ created that would serve as our analysis data set. It is important to
 note that in this process, the following water type categories were
 excluded: “Hot Tub/Spa/Whirlpool”, “Pool - Other Swimming Pool”, and
 “Unknown”. Further, any outbreak with a water type value that included
-more than one type was assigne da value of “Multiple”. After excluding
+more than one type was assigned a value of “Multiple”. After excluding
 these, we were left with 8 different water type predictor categories.
 Regarding the outcome variable, a new variable named “death_occurred”
 was created that was defined as 1 if \>=1 death was recorded, and 0 if
 no deaths were recorded. Regarding the predictors, illnesses was coded
-as a numeric predictor and etiology was coded as a category, factor
+as a numeric predictor and etiology was coded as a categorical factor
 variable. The resulting subset dataset contained 1,196 rows
 (i.e. different waterborne illness outbreaks). Since in this case I
 chose to use a logistic regression model, we are modeling the log odds
@@ -115,10 +116,10 @@ water type that were absorbed into “Other” include: Bulk Water Purchase,
 Commercially-Bottled, Non-Transient Non-Community, and Transient
 Noncommunity. Another data decision I made was to collapse the 100 or so
 categories for the etiology confounder variable into just a single
-binary classifier, since most of the death accompany outbreaks stemmed
-from Legionella-related illnesses. Thus, the final categories for this
-confounder variable were set to (via the code below) Legionella vs
-Other.
+binary classifier, since most of the outbreaks resulting in death
+stemmed from Legionella-related illnesses. Thus, the final categories
+for this confounder variable were set to (via the code below) Legionella
+vs Other.
 
 ``` r
 
@@ -346,7 +347,7 @@ summary(water_type_death_mod)
 mod_no_water_type <- glm(death_occurred ~ illnesses + etiology, family = binomial(), data = waterborne_df_analysis_final
 )
 
-# Likelihood-ratio test: this is now performed to check with adding water_type to the model improves the model fit at all, which is testing whether H0 all the indicator variables for water type are 0, vs. whether they are not. The below calculate a LRT statistic, which we can then compare to our Chi Square distribution
+# Likelihood-ratio test: this is now performed to check whether adding water_type to the model improves the model fit at all, which is testing whether H0 all the indicator variables for water type are 0, vs. whether they are not. The below calculate a LRT statistic, which we can then compare to our Chi Square distribution (this is an alternative to checking each individual water_type indiciator Wald test p-value, so that we can look at just one singular p-value).
 anova(mod_no_water_type, water_type_death_mod, test = "Chisq")
 ```
 
@@ -360,17 +361,17 @@ anova(mod_no_water_type, water_type_death_mod, test = "Chisq")
 
 From the results of the L.R.T. (performed via the anova function in R),
 we obtain a p-value of 0.1048. Since this value is \> .05 (our standard
-cut off), we are unable to reject the null hypothesis, whihc is that
+cut off), we are unable to reject the null hypothesis, which is that
 water type is not associated with the probability of a particular
 outbreak resulting in \>=1 death or not.
 
 ### Discussion and Interpretations
 
-From the results of our ANOVA, according to the data analyzed in this
-analysis, we were able to say that there is no evidence of a
-statistically significant association between the type of water
-containing the pathogen, and the probability that an outbreak will
-result in \>=1 deaths. However, although our p-value was \>.05, it was
+From the results of our likelihood-ratio test (LRT), according to the
+data analyzed in this analysis, we were able to say that there is no
+evidence of a statistically significant association between the type of
+water containing the pathogen, and the probability that an outbreak will
+result in \>=1 death. However, although our p-value was \>.05, it was
 still close, which may potentially prompt others to explore this topic
 further, potentially with a greater sample in order to try and detect a
 more significant effect.
@@ -392,14 +393,20 @@ a problematic start. For instance, there were 530 outbreak data points
 of type “Community”, but just 71 outbreak data points of type
 Individual/Private. While this imbalance does not necessarily lead to
 biased estimates, in future analyses more time could be taken to get
-these counts closer to eachother. Another limitation here is how missing
-and “Unknown” data was handled. For the purposes of this project, all
-missing and unknown data was exclded, without thorough discussion of the
-category of the missing data (i.e. whether it was MCAR, MAR, or MNAR).
-In future explorations, a more thorough discussion and thought process
-for handling this missing data could be considered. Lastly, one final
-limitation may be regarding how I handled the etiology confounder
-variable; although compressing all of the categories into just
-Legionella and Other made sense in this analysis, it does neglect the
-information carreid by separate non-Legionella braod categories of
+these counts closer to each other. Another limitation here is how
+missing and “Unknown” data was handled. For the purposes of this
+project, all missing and unknown data was excluded, without thorough
+discussion of the category of the missing data (i.e. whether it was
+MCAR, MAR, or MNAR). In future explorations, a more thorough discussion
+and thought process for handling this missing data could be considered.
+Lastly, one final limitation may be regarding how I handled the etiology
+confounder variable; although compressing all of the categories into
+just Legionella and Other made sense in this analysis, it does neglect
+the information carried by separate non-Legionella broad categories of
 pathogen. This may factor into future analyses on this topic as well.
+
+Kunz, Jasen M., Hannah Lawinger, Shanna Miko, et al. 2024. “Surveillance
+of Waterborne Disease Outbreaks Associated with Drinking Water - United
+States, 2015-2020.” *Morbidity and Mortality Weekly Report. Surveillance
+Summaries (Washington, D.C. : 2002)* (United States) 73 (1): 1–23.
+<https://doi.org/10.15585/mmwr.ss7301a1>.
